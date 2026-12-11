@@ -13,6 +13,8 @@ steps:
     kind: agent_task
     title: "Shortlist {{shortlist_size}} {{category}} suppliers in {{region}}"
     skill: supplier-research
+    context:
+      - { source: supplier-registry, query: search, params: { category: "{{category}}", region: "{{region}}" }, as: registry_matches }
     output:
       type: record
       record_type: supplier-shortlist

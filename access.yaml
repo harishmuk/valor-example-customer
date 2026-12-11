@@ -1,0 +1,4 @@
+# People fill the company's roles.
+people:
+  - { id: dana, name: Dana Lee, roles: [owner] }
+  - { id: sam, name: Sam Ortiz, roles: [buyer] }

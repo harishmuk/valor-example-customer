@@ -1,0 +1,5 @@
+workspace: example-customer
+layer: customer
+extends:
+  - name: example-company
+    path: ../valor-example-company

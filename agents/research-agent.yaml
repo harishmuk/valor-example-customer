@@ -1,0 +1,9 @@
+# The customer's account for the company's recommended agent.
+id: research-agent
+kind: agent
+title: Research and outreach agent
+handles: [shortlist, draft, send]
+adapter: { type: mcp, token: "secret://AGENT_RESEARCH_TOKEN" }
+rank: 1
+limits: { concurrent: 3 }
+test_setup: { mail_from: research-agent@agents.test }

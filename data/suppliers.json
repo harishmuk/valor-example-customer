@@ -1,0 +1,138 @@
+[
+ {
+  "name": "Garden State Box",
+  "domain": "gardenstatebox.test",
+  "email": "sales@gardenstatebox.test",
+  "category": "corrugated boxes",
+  "region": "NJ",
+  "source_url": "registry://suppliers/gardenstatebox.test"
+ },
+ {
+  "name": "Raritan Corrugated",
+  "domain": "raritancorrugated.test",
+  "email": "sales@raritancorrugated.test",
+  "category": "corrugated boxes",
+  "region": "NJ",
+  "source_url": "registry://suppliers/raritancorrugated.test"
+ },
+ {
+  "name": "Palisades Packaging",
+  "domain": "palisadespack.test",
+  "email": "sales@palisadespack.test",
+  "category": "corrugated boxes",
+  "region": "NJ",
+  "source_url": "registry://suppliers/palisadespack.test"
+ },
+ {
+  "name": "Hudson Fold Co.",
+  "domain": "hudsonfold.test",
+  "email": "sales@hudsonfold.test",
+  "category": "corrugated boxes",
+  "region": "NJ",
+  "source_url": "registry://suppliers/hudsonfold.test"
+ },
+ {
+  "name": "Passaic Paper Products",
+  "domain": "passaicpaper.test",
+  "email": "sales@passaicpaper.test",
+  "category": "corrugated boxes",
+  "region": "NJ",
+  "source_url": "registry://suppliers/passaicpaper.test"
+ },
+ {
+  "name": "Pine Barrens Box",
+  "domain": "pinebarrensbox.test",
+  "email": "sales@pinebarrensbox.test",
+  "category": "corrugated boxes",
+  "region": "NJ",
+  "source_url": "registry://suppliers/pinebarrensbox.test"
+ },
+ {
+  "name": "Delaware Bay Carton",
+  "domain": "delawarebaycarton.test",
+  "email": "sales@delawarebaycarton.test",
+  "category": "corrugated boxes",
+  "region": "NJ",
+  "source_url": "registry://suppliers/delawarebaycarton.test"
+ },
+ {
+  "name": "Meadowlands Box",
+  "domain": "meadowlandsbox.test",
+  "email": "sales@meadowlandsbox.test",
+  "category": "corrugated boxes",
+  "region": "NJ",
+  "source_url": "registry://suppliers/meadowlandsbox.test"
+ },
+ {
+  "name": "Ramapo Corrugated",
+  "domain": "ramapocorr.test",
+  "email": "sales@ramapocorr.test",
+  "category": "corrugated boxes",
+  "region": "NJ",
+  "source_url": "registry://suppliers/ramapocorr.test"
+ },
+ {
+  "name": "Shore Pack",
+  "domain": "shorepack.test",
+  "email": "sales@shorepack.test",
+  "category": "corrugated boxes",
+  "region": "NJ",
+  "source_url": "registry://suppliers/shorepack.test"
+ },
+ {
+  "name": "Monmouth Carton",
+  "domain": "monmouthcarton.test",
+  "email": "sales@monmouthcarton.test",
+  "category": "corrugated boxes",
+  "region": "NJ",
+  "source_url": "registry://suppliers/monmouthcarton.test"
+ },
+ {
+  "name": "Bergen Boxworks",
+  "domain": "bergenboxworks.test",
+  "email": "sales@bergenboxworks.test",
+  "category": "corrugated boxes",
+  "region": "NJ",
+  "source_url": "registry://suppliers/bergenboxworks.test"
+ },
+ {
+  "name": "Keystone Pallet",
+  "domain": "keystonepallet.test",
+  "email": "sales@keystonepallet.test",
+  "category": "pallets",
+  "region": "PA",
+  "source_url": "registry://suppliers/keystonepallet.test"
+ },
+ {
+  "name": "Allegheny Skids",
+  "domain": "alleghenyskids.test",
+  "email": "sales@alleghenyskids.test",
+  "category": "pallets",
+  "region": "PA",
+  "source_url": "registry://suppliers/alleghenyskids.test"
+ },
+ {
+  "name": "Susquehanna Crate",
+  "domain": "susquehannacrate.test",
+  "email": "sales@susquehannacrate.test",
+  "category": "pallets",
+  "region": "PA",
+  "source_url": "registry://suppliers/susquehannacrate.test"
+ },
+ {
+  "name": "Brooklyn Box Co.",
+  "domain": "brooklynbox.test",
+  "email": "sales@brooklynbox.test",
+  "category": "corrugated boxes",
+  "region": "NY",
+  "source_url": "registry://suppliers/brooklynbox.test"
+ },
+ {
+  "name": "Lehigh Corrugated",
+  "domain": "lehighcorr.test",
+  "email": "sales@lehighcorr.test",
+  "category": "corrugated boxes",
+  "region": "PA",
+  "source_url": "registry://suppliers/lehighcorr.test"
+ }
+]

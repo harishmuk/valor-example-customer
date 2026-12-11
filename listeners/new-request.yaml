@@ -1,0 +1,9 @@
+id: new-request
+source: requests
+query: open
+every: 1m
+dedupe_key: id
+start:
+  goal: q1-boxes
+  input_from_item: { category: category, region: region }
+enabled: false

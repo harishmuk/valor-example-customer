@@ -17,3 +17,7 @@ of the company's `vendor-rfq` play, changed to suit it.
 
 History (what actually happened) is not in this repo: it lives in VALOR's
 append-only event log.
+
+## Licence
+
+Apache License 2.0. See `LICENSE`.

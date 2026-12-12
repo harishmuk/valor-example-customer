@@ -14,7 +14,7 @@ steps:
     title: "Shortlist {{shortlist_size}} {{category}} suppliers in {{region}}"
     skill: supplier-research
     context:
-      - { source: supplier-registry, query: search, params: { category: "{{category}}", region: "{{region}}" }, as: registry_matches }
+      - { resource: supplier-registry, query: search, params: { category: "{{category}}", region: "{{region}}" }, as: registry_matches }
     output:
       type: record
       record_type: supplier-shortlist
@@ -24,7 +24,7 @@ steps:
       - { check: count, path: suppliers, equals: "{{shortlist_size}}" }
       - { check: unique, path: suppliers, key: domain }
       - { check: required_fields, path: suppliers, fields: [name, domain, email, source_url] }
-      - { check: matches_source, path: suppliers, source: supplier-registry, query: by_domain, key: domain, fields: [name, email, category, region], sample: 1 }
+      - { check: matches_source, path: suppliers, resource: supplier-registry, query: by_domain, key: domain, fields: [name, email, category, region], sample: 1 }
     chase_after: 10m
     give_up_after: 30m
   - id: draft
@@ -45,7 +45,7 @@ steps:
     title: "Send the request for quote to {{item.to}}"
     action: message.send
     params_from: draft
-    verify: { check: sent_exactly, source: mail, query: sent }
+    verify: { check: sent_exactly, resource: mail, query: sent }
     chase_after: 10m
     give_up_after: 1h
 outcomes:
@@ -53,7 +53,7 @@ outcomes:
     after_step: send
     foreach_item: true
     within: 3d
-    source: mail
+    resource: mail
     query: replies
     params: { from: "{{item.to}}" }
     on_miss: { inbox: "No reply from {{item.to}} within the window: follow up or drop" }

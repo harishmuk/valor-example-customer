@@ -1,5 +1,5 @@
 id: new-request
-source: requests
+resource: requests
 query: open
 every: 1m
 dedupe_key: id

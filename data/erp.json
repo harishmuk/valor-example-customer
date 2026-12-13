@@ -1,5 +1,6 @@
 [
  {
+  "type": "vendor",
   "name": "Garden State Box",
   "domain": "gardenstatebox.test",
   "email": "sales@gardenstatebox.test",
@@ -9,6 +10,7 @@
   "iso9001": true
  },
  {
+  "type": "vendor",
   "name": "Raritan Corrugated",
   "domain": "raritancorrugated.test",
   "email": "sales@raritancorrugated.test",
@@ -18,6 +20,7 @@
   "iso9001": false
  },
  {
+  "type": "vendor",
   "name": "Palisades Packaging",
   "domain": "palisadespack.test",
   "email": "sales@palisadespack.test",
@@ -27,6 +30,7 @@
   "iso9001": true
  },
  {
+  "type": "vendor",
   "name": "Hudson Fold Co.",
   "domain": "hudsonfold.test",
   "email": "sales@hudsonfold.test",
@@ -36,6 +40,7 @@
   "iso9001": false
  },
  {
+  "type": "vendor",
   "name": "Passaic Paper Products",
   "domain": "passaicpaper.test",
   "email": "sales@passaicpaper.test",
@@ -45,6 +50,7 @@
   "iso9001": true
  },
  {
+  "type": "vendor",
   "name": "Pine Barrens Box",
   "domain": "pinebarrensbox.test",
   "email": "sales@pinebarrensbox.test",
@@ -54,6 +60,7 @@
   "iso9001": false
  },
  {
+  "type": "vendor",
   "name": "Delaware Bay Carton",
   "domain": "delawarebaycarton.test",
   "email": "sales@delawarebaycarton.test",
@@ -63,6 +70,7 @@
   "iso9001": true
  },
  {
+  "type": "vendor",
   "name": "Meadowlands Box",
   "domain": "meadowlandsbox.test",
   "email": "sales@meadowlandsbox.test",
@@ -72,6 +80,7 @@
   "iso9001": false
  },
  {
+  "type": "vendor",
   "name": "Ramapo Corrugated",
   "domain": "ramapocorr.test",
   "email": "sales@ramapocorr.test",
@@ -81,6 +90,7 @@
   "iso9001": true
  },
  {
+  "type": "vendor",
   "name": "Shore Pack",
   "domain": "shorepack.test",
   "email": "sales@shorepack.test",
@@ -90,6 +100,7 @@
   "iso9001": false
  },
  {
+  "type": "vendor",
   "name": "Monmouth Carton",
   "domain": "monmouthcarton.test",
   "email": "sales@monmouthcarton.test",
@@ -99,6 +110,7 @@
   "iso9001": true
  },
  {
+  "type": "vendor",
   "name": "Bergen Boxworks",
   "domain": "bergenboxworks.test",
   "email": "sales@bergenboxworks.test",
@@ -108,6 +120,7 @@
   "iso9001": false
  },
  {
+  "type": "vendor",
   "name": "Keystone Pallet",
   "domain": "keystonepallet.test",
   "email": "sales@keystonepallet.test",
@@ -117,6 +130,7 @@
   "iso9001": true
  },
  {
+  "type": "vendor",
   "name": "Allegheny Skids",
   "domain": "alleghenyskids.test",
   "email": "sales@alleghenyskids.test",
@@ -126,6 +140,7 @@
   "iso9001": true
  },
  {
+  "type": "vendor",
   "name": "Susquehanna Crate",
   "domain": "susquehannacrate.test",
   "email": "sales@susquehannacrate.test",
@@ -135,6 +150,7 @@
   "iso9001": true
  },
  {
+  "type": "vendor",
   "name": "Brooklyn Box Co.",
   "domain": "brooklynbox.test",
   "email": "sales@brooklynbox.test",
@@ -144,6 +160,7 @@
   "iso9001": false
  },
  {
+  "type": "vendor",
   "name": "Lehigh Corrugated",
   "domain": "lehighcorr.test",
   "email": "sales@lehighcorr.test",
@@ -151,5 +168,12 @@
   "region": "PA",
   "source_url": "registry://suppliers/lehighcorr.test",
   "iso9001": false
+ },
+ {
+  "type": "requisition",
+  "id": "req-1",
+  "category": "corrugated boxes",
+  "region": "NJ",
+  "status": "open"
  }
 ]

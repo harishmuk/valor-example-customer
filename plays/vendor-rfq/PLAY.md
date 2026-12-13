@@ -14,7 +14,7 @@ steps:
     title: "Shortlist {{shortlist_size}} {{category}} suppliers in {{region}}"
     skill: supplier-research
     context:
-      - { resource: supplier-registry, query: search, params: { category: "{{category}}", region: "{{region}}" }, as: registry_matches }
+      - { resource: erp, query: vendors, params: { category: "{{category}}", region: "{{region}}" }, as: vendor_list }
     output:
       type: record
       record_type: supplier-shortlist
@@ -24,7 +24,7 @@ steps:
       - { check: count, path: suppliers, equals: "{{shortlist_size}}" }
       - { check: unique, path: suppliers, key: domain }
       - { check: required_fields, path: suppliers, fields: [name, domain, email, source_url] }
-      - { check: matches_source, path: suppliers, resource: supplier-registry, query: by_domain, key: domain, fields: [name, email, category, region], sample: 1 }
+      - { check: matches_source, path: suppliers, resource: erp, query: vendor_by_domain, key: domain, fields: [name, email, category, region], sample: 1 }
     chase_after: 10m
     give_up_after: 30m
   - id: draft
@@ -58,8 +58,8 @@ outcomes:
     params: { from: "{{item.to}}" }
     on_miss: { inbox: "No reply from {{item.to}} within the window: follow up or drop" }
 ---
-Shortlist suppliers from the registry, draft a request for quote to each, and
+Shortlist suppliers from the ERP's vendor list, draft a request for quote to each, and
 send each one only after a person approves it. The verifier checks the
-shortlist against the registry, each draft against its supplier, and each
+shortlist against the ERP, each draft against its supplier, and each
 sent message against exactly what was approved. A reply within the window is
 the outcome.

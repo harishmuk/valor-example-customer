@@ -12,7 +12,7 @@ of the company's `vendor-rfq` play, changed to suit it.
 | `goals/q1-boxes/` | A goal with an owner and filled-in targets |
 | `plays/vendor-rfq/` | The customer's own copy of the company play (see `origin`) |
 | `agents/` | Its agent account, credentials by reference |
-| `data/` | A fictional supplier registry and purchase requests (`.test` domains only) |
+| `data/erp.json` | A fictional ERP standing in for a real one: vendors and purchase requisitions (`.test` domains only) |
 | `records/` | Readable copies of records VALOR wrote |
 
 History (what actually happened) is not in this repo: it lives in VALOR's

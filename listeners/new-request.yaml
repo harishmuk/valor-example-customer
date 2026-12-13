@@ -1,6 +1,6 @@
 id: new-request
-resource: requests
-query: open
+resource: erp
+query: open_requisitions
 every: 1m
 dedupe_key: id
 start:

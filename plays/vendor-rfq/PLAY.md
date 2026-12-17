@@ -1,4 +1,13 @@
 ---
+# ---- In plain words (written by VALOR from the definition below; edits here are lost) ----
+# Vendor shortlist and request for quote (version 1)
+# Starts with: category, region, shortlist size, quantity.
+# Steps, in order:
+# 1. An agent: Shortlist [shortlist size] [category] suppliers in [region] (skill supplier-research). VALOR checks: count, unique, required_fields, matches_source.
+# 2. For each item of shortlist.suppliers: An agent: Draft a request for quote to [name] (skill rfq-writing). VALOR checks: required_fields, equals, contains.
+# 3. For each item of draft: Action message.send: Send the request for quote to [to]. Guards apply before it runs; VALOR then confirms it with sent_exactly.
+# Done when reply received: VALOR checks mail (replies) within 3d of step send; if missed, a task: No reply from [to] within the window: follow up or drop.
+# ---- End of plain words ----
 id: vendor-rfq
 version: 1
 origin: { layer: example-company, play: vendor-rfq, version: 1 }
